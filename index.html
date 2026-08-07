@@ -1,75 +1,35 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>サンプルページ</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #111827;
-      color: #e5e7eb;
-    }
-
-    header {
-      padding: 1.5rem 2rem;
-      background: #1f2937;
-      border-bottom: 1px solid #374151;
-    }
-
-    main {
-      padding: 2rem;
-      max-width: 960px;
-      margin: 0 auto;
-    }
-
-    h1 {
-      font-size: 1.8rem;
-      margin-bottom: 0.5rem;
-    }
-
-    p {
-      line-height: 1.7;
-      margin-bottom: 1rem;
-    }
-
-    .card {
-      border: 1px solid #374151;
-      border-radius: 0.75rem;
-      padding: 1.5rem;
-      background: #111827;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-    }
-
-    a {
-      color: #60a5fa;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Oracle Redemption - Main</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <h1>Oracle Redemption World</h1>
-    <p>オリジナル世界観用のサンプルページ</p>
-  </header>
 
-  <main>
-    <section class="card">
-      <h2>セクションタイトル</h2>
-      <p>
-        ここに世界観の説明やTRPG用のルール、設定などを書いていけます。  
-        テキストを増やしたり、カード風のコンポーネントを追加したりして拡張できます。
-      </p>
-      <p>
-        <a href="#">詳しい設定ページへ</a>
-      </p>
-    </section>
-  </main>
+<body>
+<nav>
+  <a href="index.html">トップ</a>
+  <a href="worldview.html">世界観</a>
+  <a href="ability.html">能力</a>
+</nav>
+
+<div class="container">
+  <h1 class="title-glow">Oracle Redemption</h1>
+
+  <div class="icon-section">
+    <h2>武器アイコン（CSSのみ）</h2>
+
+    <!-- CSSだけで描く軽量アイコン -->
+    <div class="icon-gun"></div>
+    <div class="icon-sword"></div>
+    <div class="icon-core"></div>
+  </div>
+
+  <div class="card holo">
+    <h2>ホログラムカード（軽量エフェクト）</h2>
+    <p>CSSだけで光の筋を走らせる軽量ホログラムエフェクト。</p>
+  </div>
+</div>
+
 </body>
 </html>
